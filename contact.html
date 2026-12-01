@@ -198,5 +198,17 @@
   play();
 })();
 </script>
+<script>
+(function(){
+  var SPEED=40; /* pixels per second, same for every slider */
+  function sync(){
+    document.querySelectorAll('.sl-track,.ps-track').forEach(function(t){
+      var w=t.scrollWidth; if(w) t.style.animationDuration=(w/SPEED)+'s';
+    });
+  }
+  window.addEventListener('load',sync);
+  var r; window.addEventListener('resize',function(){clearTimeout(r);r=setTimeout(sync,200);});
+})();
+</script>
 </body>
 </html>
