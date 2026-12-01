@@ -949,3 +949,8 @@ h1,h2,h3,p{margin:0}
 .sl-item img{height:100% !important;width:100% !important;max-width:none !important;object-fit:contain}
 .sl-lead{width:240px}
 @media (max-width:680px){.sl-item{height:88px !important;width:150px;padding:10px 12px;border-radius:12px}.sl-lead{width:170px}}
+
+/* header logo: show the full logo, no circular crop */
+.brand-logo{width:auto !important;height:56px !important;border-radius:10px !important;padding:4px !important;overflow:visible !important;display:flex;align-items:center;justify-content:center;box-sizing:border-box}
+.brand-logo img{width:auto !important;height:100% !important;object-fit:contain !important;border-radius:6px}
+@media (max-width:680px){.brand-logo{height:48px !important;padding:3px !important}}
