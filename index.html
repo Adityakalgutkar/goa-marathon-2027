@@ -208,6 +208,22 @@
   </div>
 </section>
 
+<section class="kp" aria-labelledby="kp-t">
+  <div class="kp-photo" aria-hidden="true"><img loading="lazy" decoding="async" src="/assets/g-kiss.webp" alt=""></div>
+  <div class="wrap kp-in">
+    <p class="kp-tag">Prize money</p>
+    <h2 id="kp-t" class="kp-title">Run 42K.<br><em>Win ₹42,000.</em></h2>
+    <p class="kp-sub">The winner&rsquo;s prize matches the distance, for men and women, in every race.</p>
+    <dl class="kp-board">
+      <div class="kp-row r42"><dt><span>42.2</span> km</dt><i aria-hidden="true"></i><dd>₹42,000</dd></div>
+      <div class="kp-row r21"><dt><span>21.1</span> km</dt><i aria-hidden="true"></i><dd>₹21,000</dd></div>
+      <div class="kp-row r10"><dt><span>10</span> km</dt><i aria-hidden="true"></i><dd>₹10,000</dd></div>
+    </dl>
+    <p class="kp-foot"><b>₹3.6 lakh+</b> across all races, age groups and the School Run. <a href="/races#prizes">See all prizes <span aria-hidden="true">→</span></a></p>
+  </div>
+</section>
+
+
 <section class="overview" id="overview">
   <div class="ov-stage2">
     <svg class="ov-w2" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
@@ -406,6 +422,11 @@
   window.addEventListener('load',sync);
   var t; window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(sync,200)});
 })();
+</script>
+<script>
+(function(){var b=document.querySelector('.kp-board');if(!b)return;
+if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches){b.classList.add('on');return}
+new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){b.classList.add('on');o.disconnect()}})},{threshold:.4}).observe(b)})();
 </script>
 </body>
 </html>
