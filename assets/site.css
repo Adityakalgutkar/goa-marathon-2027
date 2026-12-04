@@ -1015,3 +1015,34 @@ h1,h2,h3,p{margin:0}
 .ph-latest .ph-go i{color:var(--red)}
 @media (max-width:900px){.ph-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:12px}}
 @media (max-width:600px){.ph-card{min-height:150px;padding:20px 18px 16px;gap:14px;border-radius:16px}.ph-card b{font-size:40px}.ph-card .ph-go{font-size:14px;padding-top:12px}.ph-card .ph-go i{width:30px;height:30px}}
+
+/* race photos showcase */
+.ph-sec{background:var(--night);color:#fff}
+.ph-sec .h2{color:#fff}
+.ph-sec .intro{color:#dcebc6}
+.ph-show{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.ph-steps{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px;counter-reset:st}
+.ph-steps li{position:relative;padding:0 0 0 52px;display:grid;gap:2px}
+.ph-steps li::before{counter-increment:st;content:counter(st);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--leaf);color:var(--night);font-weight:800;display:grid;place-items:center}
+.ph-steps b{font-size:18px;color:#fff}
+.ph-steps span{color:#c9dcb2;font-size:15px}
+.ph-fan{position:relative;height:420px}
+.ph-fan img{position:absolute;width:56%;aspect-ratio:4/5;object-fit:cover;object-position:center 30%;border-radius:20px;border:6px solid #fff;box-shadow:0 30px 60px -28px rgba(0,0,0,.6)}
+.ph-fan img:nth-child(1){left:0;top:40px;transform:rotate(-7deg)}
+.ph-fan img:nth-child(2){left:22%;top:0;z-index:2;transform:rotate(2deg)}
+.ph-fan img:nth-child(3){right:0;top:50px;transform:rotate(8deg)}
+.ph-bib{position:absolute;z-index:3;left:30%;bottom:-6px;background:#fff;color:var(--red);font-weight:800;font-size:22px;padding:12px 20px 12px;border-radius:10px;border-top:8px solid var(--red);box-shadow:0 16px 30px -16px rgba(0,0,0,.6);display:grid;line-height:1.05}
+.ph-bib small{font-size:12px;color:var(--copy);font-weight:700}
+.ph-sec .ph-card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);color:#fff}
+.ph-sec .ph-card b{color:var(--leaf)}
+.ph-sec .ph-card:hover{background:rgba(255,255,255,.12)}
+.ph-sec .ph-card .ph-go{border-color:rgba(255,255,255,.18)}
+.ph-sec .ph-latest{background:var(--red);border-color:var(--red)}
+.ph-sec .ph-latest b{color:#fff}
+.ph-sec .ph-latest:hover{background:#b0262c}
+.ph-sec .ph-note{color:#c9dcb2}
+.ph-sec .ph-grid{margin-top:56px}
+@media (max-width:900px){.ph-show{grid-template-columns:1fr;gap:36px}.ph-fan{height:330px;max-width:460px}}
+@media (max-width:600px){.ph-fan{height:250px}.ph-fan img{border-width:4px;border-radius:14px}.ph-bib{font-size:18px;padding:8px 14px}}
+.ph-sec{overflow:hidden}
+@media (max-width:600px){.ph-fan{margin-inline:8px}}
