@@ -1072,3 +1072,27 @@ h1,h2,h3,p{margin:0}
 .kp-foot a{color:#fff;font-weight:800;text-decoration:none;border-bottom:2px solid var(--red);padding-bottom:2px;margin-left:6px;white-space:nowrap}
 @media (max-width:900px){.kp{display:block;min-height:0}.kp-photo{position:relative;inset:auto;height:360px}.kp-photo::after{background:linear-gradient(180deg,rgba(29,58,11,0) 40%,var(--night) 100%)}.kp-in{padding-top:8px;padding-bottom:64px}.kp-in>*{max-width:none}}
 @media (max-width:600px){.kp-photo{height:300px}.kp-row dt span,.kp-row dd{font-size:26px}}
+
+/* ===== Hero on phones: photo on top, text below ===== */
+@media (max-width:680px){
+  .hero.hero-full{min-height:0}
+  .hero-full .hero-img{inset:0 0 auto 0;height:min(46vh,380px)}
+  .hero-full .hs-s.on{transform:none}
+  .hero-shade{inset:0 0 auto 0;height:min(46vh,380px);background:linear-gradient(180deg,rgba(29,58,11,0) 55%,#1d3a0b 100%)}
+  .hero-full .hero-in{min-height:0;padding:calc(min(46vh,380px) - 28px) 20px 40px}
+  .hero-full h1{font-size:50px;margin-top:16px}
+  .hero-full .hs-dots{margin-top:28px}
+}
+/* phones: whole hero inside the first screen */
+@media (max-width:680px){
+  .hero.hero-full{--ph:clamp(200px,calc(100svh - 395px),430px)}
+  .hero-full .hero-img,.hero-shade{height:var(--ph)}
+  .hero-full .hero-in{padding:calc(var(--ph) - 22px) 20px 22px}
+  .hero-full .hero-date{font-size:12.5px;padding:7px 12px}
+  .hero-full h1{font-size:clamp(36px,10.5vw,44px);line-height:.95;max-width:none;margin:12px 0 8px}
+  .hero-full h1 .h1-sp{font-size:17px;margin-bottom:2px}
+  .hero-full .hero-tag{font-size:19px;margin:0 0 16px;max-width:none}
+  .hero-full .hero-ctas{display:flex;flex-wrap:nowrap;gap:10px}
+  .hero-full .hero-ctas .btn{flex:1;justify-content:center;text-align:center;padding:13px 10px;font-size:15px;white-space:nowrap}
+  .hero-full .hs-dots{position:absolute;top:calc(var(--ph) - 70px);right:20px;left:auto;margin:0;gap:8px}
+}
