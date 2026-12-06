@@ -1100,3 +1100,35 @@ h1,h2,h3,p{margin:0}
 @media (max-width:680px){
   .hero-full .hs-s:first-child{object-position:82% 30% !important}
 }
+
+/* ===== Donate section ===== */
+.don{background:#f1f6e8;padding:96px 0}
+.don-in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:72px;align-items:center}
+.don-copy .h2{font-size:clamp(40px,5.4vw,68px);line-height:.98;letter-spacing:-.035em;margin:0 0 18px;color:#152b28}
+.don-copy>p{font-size:19px;line-height:1.6;color:#43575c;max-width:42ch;margin:0 0 28px}
+.don-upi{display:inline-flex;align-items:center;gap:14px;background:#fff;border:1px solid #dbe3d9;border-radius:14px;padding:10px 10px 10px 18px;margin-bottom:18px}
+.don-id{font-weight:700;font-size:19px;letter-spacing:.02em;color:#152b28;font-variant-numeric:tabular-nums}
+.don-copy-btn{font:inherit;font-weight:700;font-size:15px;background:#1d3a0b;color:#fff;border:0;border-radius:10px;padding:10px 16px;cursor:pointer}
+.don-copy-btn:hover{background:#2a5210}
+.don-copy-btn:focus-visible{outline:3px solid #c92e34;outline-offset:2px}
+.don-app{display:none;margin-bottom:6px}
+.don-copy .don-note{font-size:15px;color:#526158;margin:18px 0 0;max-width:none}
+.don-note a{color:#1d3a0b;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.don-card{margin:0;background:#1d3a0b;border-radius:28px;padding:44px 36px 32px;text-align:center;color:#fff;max-width:440px;justify-self:center;width:100%;box-shadow:0 30px 60px -30px rgba(21,43,40,.55)}
+.don-plate{position:relative;background:#fff;border-radius:16px;padding:20px;margin:0 auto;max-width:300px}
+.don-plate::before{content:"";position:absolute;inset:-14px;pointer-events:none;background:
+ linear-gradient(#c9e98a,#c9e98a) left top/34px 4px no-repeat,linear-gradient(#c9e98a,#c9e98a) left top/4px 34px no-repeat,
+ linear-gradient(#c9e98a,#c9e98a) right top/34px 4px no-repeat,linear-gradient(#c9e98a,#c9e98a) right top/4px 34px no-repeat,
+ linear-gradient(#c9e98a,#c9e98a) left bottom/34px 4px no-repeat,linear-gradient(#c9e98a,#c9e98a) left bottom/4px 34px no-repeat,
+ linear-gradient(#c9e98a,#c9e98a) right bottom/34px 4px no-repeat,linear-gradient(#c9e98a,#c9e98a) right bottom/4px 34px no-repeat;border-radius:10px}
+.don-plate img{display:block;width:100%;height:auto}
+.don-card figcaption{margin-top:30px;display:flex;flex-direction:column;gap:6px}
+.don-card figcaption b{font-size:24px;letter-spacing:-.01em}
+.don-card figcaption span{font-size:15px;color:#c9e98a}
+@media (max-width:900px){
+  .don{padding:64px 0}
+  .don-in{grid-template-columns:1fr;gap:44px}
+  .don-app{display:inline-flex}
+  .don-card{padding:40px 24px 28px}
+}
+@media (max-width:420px){.don-id{font-size:17px}.don-upi{width:100%;justify-content:space-between}}

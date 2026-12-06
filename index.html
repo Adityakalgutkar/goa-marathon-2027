@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=20261206b">
+<link rel="stylesheet" href="/assets/site.css?v=20261207b">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SportsEvent", "name": "Putzmeister Goa Marathon 2027", "description": "Full Marathon (42 km), Half Marathon (21 km), 10K Run and 5K Dream Run in Panjim, Goa.", "startDate": "2027-01-24", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "sport": "Running", "url": "https://goamarathon.org/", "image": ["https://goamarathon.org/assets/og-image.jpg"], "location": {"@type": "Place", "name": "Sports Authority of Goa (SAG) Ground, Campal", "address": {"@type": "PostalAddress", "addressLocality": "Panjim", "addressRegion": "Goa", "addressCountry": "IN"}}, "organizer": {"@type": "Organization", "name": "Goa Marathon", "url": "https://goamarathon.org/", "telephone": "+91 9112695531", "email": "goamarathon@gmail.com"}, "offers": {"@type": "AggregateOffer", "priceCurrency": "INR", "lowPrice": "600", "highPrice": "2350", "url": "https://www.runindia.in/events/DsZ2gUEhFgjpGWOcifSqrg", "availability": "https://schema.org/InStock", "validThrough": "2027-01-15"}}</script>
 </head>
 <body>
@@ -266,6 +266,25 @@
   </div>
 </section>
 
+<section class="don" id="donate" aria-labelledby="don-t">
+  <div class="wrap don-in">
+    <div class="don-copy">
+      <h2 class="h2" id="don-t">Can’t run? Give.</h2>
+      <p>Goa Marathon is organised in support of El Shaddai Charitable Trust. Scan the code with any UPI app and give what you can.</p>
+      <div class="don-upi">
+        <span class="don-id" id="upi-id">12257750@cbin</span>
+        <button type="button" class="don-copy-btn" id="upi-copy" aria-label="Copy UPI ID">Copy UPI ID</button>
+      </div>
+      <a class="btn btn-sun don-app" href="upi://pay?pa=12257750@cbin&amp;pn=Goa%20Marathon&amp;cu=INR">Pay with a UPI app</a>
+      <p class="don-note">Need an 80G tax receipt? <a href="https://childrescue.net/donate/" target="_blank" rel="noopener">Donate through Child Rescue</a>.</p>
+    </div>
+    <figure class="don-card">
+      <div class="don-plate"><img src="/assets/donate-qr.svg" width="300" height="300" alt="UPI QR code to donate to Goa Marathon" loading="lazy" decoding="async"></div>
+      <figcaption><b>Goa Marathon</b><span>Scan with GPay, PhonePe, Paytm or any UPI app</span></figcaption>
+    </figure>
+  </div>
+</section>
+
 <section class="sec">
   <div class="wrap">
     <h2 class="h2">Fourteen editions on Goa’s streets.</h2>
@@ -427,6 +446,9 @@
 (function(){var b=document.querySelector('.kp-board');if(!b)return;
 if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches){b.classList.add('on');return}
 new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){b.classList.add('on');o.disconnect()}})},{threshold:.4}).observe(b)})();
+</script>
+<script>
+(function(){var b=document.getElementById('upi-copy');if(!b)return;b.addEventListener('click',function(){var t='12257750@cbin';function ok(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy UPI ID'},2000)}try{navigator.clipboard.writeText(t).then(ok,function(){})}catch(e){}})})();
 </script>
 </body>
 </html>
