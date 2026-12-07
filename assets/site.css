@@ -1132,3 +1132,23 @@ h1,h2,h3,p{margin:0}
   .don-card{padding:40px 24px 28px}
 }
 @media (max-width:420px){.don-id{font-size:17px}.don-upi{width:100%;justify-content:space-between}}
+
+/* ===== Race day schedule ===== */
+.sched{margin-top:36px;overflow-x:auto;border:1px solid #dce4dc;border-radius:16px;background:#fff}
+.sched table{width:100%;border-collapse:collapse;min-width:620px}
+.sched th{text-align:left;font-size:14px;font-weight:700;color:#526158;padding:16px 20px;border-bottom:1px solid #dce4dc;background:#f1f6e8}
+.sched td{padding:18px 20px;border-bottom:1px solid #e8eee6;font-size:17px;color:#152b28;vertical-align:top}
+.sched tr:last-child td{border-bottom:0}
+.sched td:first-child{font-weight:800}
+.sched td small{display:block;font-weight:500;font-size:14px;color:#526158;margin-top:3px}
+.sched td b{color:#c92e34}
+@media (max-width:680px){
+  .sched{overflow:visible;border:0;background:none}
+  .sched table,.sched tbody,.sched tr,.sched td{display:block;min-width:0;width:100%}
+  .sched thead{display:none}
+  .sched tr{background:#fff;border:1px solid #dce4dc;border-radius:16px;padding:6px 18px 10px;margin-bottom:14px}
+  .sched td{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid #eef2ec;font-size:16px;text-align:right}
+  .sched td:first-child{display:block;text-align:left;font-size:18px;padding:14px 0 12px}
+  .sched td:last-child{border-bottom:0}
+  .sched td[data-l]::before{content:attr(data-l);font-weight:600;color:#526158;text-align:left}
+}
