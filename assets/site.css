@@ -1166,3 +1166,14 @@ h1,h2,h3,p{margin:0}
 .fc-card figcaption span{font-size:15px;color:#c9e98a}
 @media (max-width:900px){.fc{padding:56px 0 48px}.fc-grid{grid-template-columns:1fr}.fc-card{min-height:0;aspect-ratio:4/5}.fc-wide{aspect-ratio:3/2}}
 .fc-actor img{object-position:50% 6%}
+
+/* ===== Inner page heroes on phones: photo on top, text below ===== */
+@media (max-width:680px){
+  .phero{display:block;min-height:0;overflow:hidden}
+  .phero>img{position:relative;inset:auto;display:block;width:100%;height:300px;object-fit:cover}
+  .phero .hero-shade{position:absolute;top:0;left:0;right:0;bottom:auto;height:300px;background:linear-gradient(180deg,rgba(29,58,11,0) 60%,#1d3a0b 100%)}
+  .phero-in{position:relative;padding:4px 20px 34px;margin-top:-18px}
+  .phero .crumb{margin-bottom:14px}
+  .phero h1{font-size:42px;max-width:none;margin-bottom:12px}
+  .phero p{font-size:17px}
+}
