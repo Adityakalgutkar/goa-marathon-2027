@@ -1177,3 +1177,23 @@ h1,h2,h3,p{margin:0}
   .phero h1{font-size:42px;max-width:none;margin-bottom:12px}
   .phero p{font-size:17px}
 }
+
+/* partners: tiers and roles */
+.pt{padding-top:8px}
+.pt-top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px}
+.pt-big{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 24px;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.pt-big.pt-lead{border:2px solid var(--palm)}
+.pt-big small{font-size:14px;font-weight:800;color:var(--palm)}
+.pt-big img{width:100%;max-height:130px;object-fit:contain;object-position:left center}
+.pt-h{font-size:15px;font-weight:800;color:var(--copy);margin:34px 0 12px;text-align:left}
+.pt-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.pt-tile{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 14px 12px;display:flex;flex-direction:column;gap:8px}
+.pt-logo{height:84px;display:flex;align-items:center;justify-content:center}
+.pt-logo img{max-width:100%;max-height:100%;object-fit:contain}
+.pt-txt{font-weight:800;font-size:18px;text-align:center;color:var(--ink);line-height:1.2}
+.pt-role{font-size:13px;font-weight:700;color:var(--palm);text-align:center;border-top:1px solid var(--line);padding-top:8px}
+@media (max-width:900px){.pt-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:680px){.pt-top{grid-template-columns:1fr}.pt-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pt-logo{height:68px}.pt-tile{padding:12px 10px 10px}.pt-big img{max-height:90px}.pt-txt{font-size:16px}}
+/* school run note, donation link */
+.sched-note{margin:18px 0 0;font-size:15px;color:var(--copy);max-width:70ch}
+.sched-note a,.don-copy p a{color:inherit;text-decoration:underline}
