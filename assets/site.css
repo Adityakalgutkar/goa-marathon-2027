@@ -1197,3 +1197,4 @@ h1,h2,h3,p{margin:0}
 /* school run note, donation link */
 .sched-note{margin:18px 0 0;font-size:15px;color:var(--copy);max-width:70ch}
 .sched-note a,.don-copy p a{color:inherit;text-decoration:underline}
+.pt-logo img[src*="zuno"],.pt-logo img[src*="meatisserie"]{border-radius:8px}
