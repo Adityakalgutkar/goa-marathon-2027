@@ -1198,3 +1198,14 @@ h1,h2,h3,p{margin:0}
 .sched-note{margin:18px 0 0;font-size:15px;color:var(--copy);max-width:70ch}
 .sched-note a,.don-copy p a{color:inherit;text-decoration:underline}
 .pt-logo img[src*="zuno"],.pt-logo img[src*="meatisserie"]{border-radius:8px}
+
+/* hero: registration closes line */
+.hero-full .hero-ctas{align-items:center}
+.hero-full .hero-close{display:inline-flex;align-items:center;gap:10px;margin:0 0 0 8px;padding:9px 16px;border:1.5px solid #cadfb2;border-radius:999px;background:rgba(21,43,40,.78);color:#cadfb2;font-size:16px;font-weight:800;letter-spacing:.005em;line-height:1.2}
+.hero-full .hero-close::before{content:"";width:9px;height:9px;border-radius:50%;background:#cadfb2;flex:none}
+@media (max-width:680px){
+  .hero.hero-full{--ph:clamp(200px,calc(100svh - 445px),430px)}
+  .hero-full .hero-ctas{flex-wrap:wrap;row-gap:12px}
+  .hero-full .hero-ctas .btn{flex:1 1 calc(50% - 5px)}
+  .hero-full .hero-close{margin:0;padding:8px 14px;font-size:14.5px}
+}

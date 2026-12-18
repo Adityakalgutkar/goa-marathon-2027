@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=20261210a">
+<link rel="stylesheet" href="/assets/site.css?v=20261218a">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SportsEvent", "name": "Putzmeister Goa Marathon 2027", "description": "Full Marathon (42 km), Half Marathon (21 km), 10K Run and 5K Dream Run in Panjim, Goa.", "startDate": "2027-01-24", "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "sport": "Running", "url": "https://goamarathon.org/", "image": ["https://goamarathon.org/assets/og-image.jpg"], "location": {"@type": "Place", "name": "Sports Authority of Goa (SAG) Ground, Campal", "address": {"@type": "PostalAddress", "addressLocality": "Panjim", "addressRegion": "Goa", "addressCountry": "IN"}}, "organizer": {"@type": "Organization", "name": "Goa Marathon", "url": "https://goamarathon.org/", "telephone": "+91 9112695531", "email": "goamarathon@gmail.com"}, "offers": {"@type": "AggregateOffer", "priceCurrency": "INR", "lowPrice": "600", "highPrice": "2350", "url": "https://www.runindia.in/events/DsZ2gUEhFgjpGWOcifSqrg", "availability": "https://schema.org/InStock", "validThrough": "2027-01-15"}}</script>
 </head>
 <body>
@@ -77,6 +77,7 @@
     <div class="hero-ctas">
       <a class="btn btn-sun" href="https://www.runindia.in/events/DsZ2gUEhFgjpGWOcifSqrg" target="_blank" rel="noopener">Register now</a>
       <a class="btn btn-line" href="#races">Explore the races</a>
+      <p class="hero-close" id="reg-close" role="status">Registration closes 15 January 2027</p>
     </div>
     <div class="hs-dots" role="group" aria-label="Choose photo"><button aria-label="Photo 1" aria-current="true"></button><button aria-label="Photo 2"></button><button aria-label="Photo 3"></button><button aria-label="Photo 4"></button><button aria-label="Photo 5"></button></div>
   </div>
@@ -379,6 +380,17 @@
   var cd = document.getElementById('cd');
   function tick(){ if(!cd) return; cd.textContent = Math.max(0, Math.ceil((race - Date.now()) / 86400000)); }
   tick(); setInterval(tick, 60000);
+
+  var rc = document.getElementById('reg-close');
+  function regTick(){
+    if(!rc) return;
+    var closeAt = new Date('2027-01-15T23:59:59+05:30').getTime(), now = Date.now();
+    if(now > closeAt){ rc.textContent = 'Registration is closed'; return; }
+    var ist = new Date(now + 19800000);
+    var d = Math.round((Date.UTC(2027,0,15) - Date.UTC(ist.getUTCFullYear(), ist.getUTCMonth(), ist.getUTCDate())) / 86400000);
+    rc.textContent = d <= 0 ? 'Last day to register!' : 'Registration closes in ' + d + (d === 1 ? ' day' : ' days');
+  }
+  regTick(); setInterval(regTick, 60000);
 
   var btn = document.getElementById('menuBtn'), nav = document.getElementById('mnav');
   btn.addEventListener('click', function(){
