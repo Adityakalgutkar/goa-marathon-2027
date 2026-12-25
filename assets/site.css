@@ -1209,3 +1209,8 @@ h1,h2,h3,p{margin:0}
   .hero-full .hero-ctas .btn{flex:1 1 calc(50% - 5px)}
   .hero-full .hero-close{margin:0;padding:8px 14px;font-size:14.5px}
 }
+
+/* accessibility and image sizing */
+:where(img[width][height]){width:auto;height:auto}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:1000;background:#fff;color:#1d3a0b;font-weight:800;padding:10px 16px;border-radius:8px;text-decoration:none;border:2px solid #1d3a0b}
+.skip-link:focus{top:12px}
